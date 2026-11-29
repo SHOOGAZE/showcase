@@ -2,56 +2,11 @@
   "artboards": [
     {
       "file": "Showcase.dc.html",
-      "x": 2880,
+      "x": 0,
       "y": 0,
       "w": 1360,
       "h": 3900,
       "title": "Showcase",
-      "expand": "fill"
-    },
-    {
-      "file": "Index.dc.html",
-      "x": 4320,
-      "y": 0,
-      "w": 1360,
-      "h": 2900,
-      "title": "Index",
-      "expand": "fill"
-    },
-    {
-      "file": "Rack.dc.html",
-      "x": 5760,
-      "y": 0,
-      "w": 1360,
-      "h": 4300,
-      "title": "Rack",
-      "expand": "fill"
-    },
-    {
-      "file": "Mosaic.dc.html",
-      "x": 7200,
-      "y": 0,
-      "w": 1360,
-      "h": 1900,
-      "title": "Mosaic",
-      "expand": "fill"
-    },
-    {
-      "file": "Main.dc.html",
-      "x": 0,
-      "y": 0,
-      "w": 1360,
-      "h": 4400,
-      "title": "Helvetica",
-      "expand": "fill"
-    },
-    {
-      "file": "Pixel.dc.html",
-      "x": 1360,
-      "y": -77,
-      "w": 1360,
-      "h": 4800,
-      "title": "Pixel",
       "expand": "fill"
     }
   ],

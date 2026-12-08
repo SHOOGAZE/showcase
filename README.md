@@ -1,4 +1,6 @@
-# Showcase — design reference
+# Showcase — design reference 
+
+Live at https://shoogaze.github.io/showcase/
 
 This is a design mockup created in a visual design tool, exported as a
 standalone page. Treat it as a REFERENCE MOCKUP, not production code:

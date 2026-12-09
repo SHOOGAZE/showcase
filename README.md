@@ -1,5 +1,7 @@
 # SHOOGAZE — showcase
 
+Live at: https://shoogaze.github.io/showcase/
+
 A single static page that shows all projects by Kirill Kinderhart, grouped into families.
 
 - `index.html` is the whole site: no build step, no dependencies. Fonts come from Google Fonts.
